@@ -28,7 +28,7 @@ ProxyChecker is a tool that checks the validity of proxy servers by attempting t
 1. **Download**:
    - Grab the pre-built executable from the [Releases page](link-to-releases) or clone the repository:
      ```bash
-     git clone https://github.com/yourusername/ProxyChecker.git
+     git clone https://github.com/RaccoonFacts/simple-proxy-checker.git
 
 
 
