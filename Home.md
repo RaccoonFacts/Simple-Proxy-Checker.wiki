@@ -4,8 +4,6 @@
 Welcome to the ProxyChecker Wiki! This documentation covers everything you need to know about ProxyChecker v1.0, a C# Windows Forms application designed to test proxy server connectivity. Whether you're a user looking to validate proxies or a developer interested in contributing, this wiki has you covered.
 
 - **Current Version**: 1.0 (Released March 11, 2025)
-- **Repository**: [Link to your GitHub repo]
-- **License**: MIT (or specify your chosen license)
 
 ## Navigation
 - [Getting Started](#getting-started)
