@@ -1,7 +1,7 @@
-# ProxyChecker Wiki
+# Simple Proxy Checker Wiki
 
 ## Welcome
-Welcome to the ProxyChecker Wiki! This documentation covers everything you need to know about ProxyChecker v1.0, a C# Windows Forms application designed to test proxy server connectivity. Whether you're a user looking to validate proxies or a developer interested in contributing, this wiki has you covered.
+Welcome to the Simple Proxy Checker Wiki! This documentation covers everything you need to know about Simple Proxy Checker v1.0, a C# Windows Forms application designed to test proxy server connectivity. Whether you're a user looking to validate proxies or a developer interested in contributing, this wiki has you covered.
 
 - **Current Version**: 1.0 (Released March 11, 2025)
 
@@ -17,7 +17,7 @@ Welcome to the ProxyChecker Wiki! This documentation covers everything you need 
 # Getting Started
 
 ## Overview
-ProxyChecker is a tool that checks the validity of proxy servers by attempting to connect to `http://www.google.com` through each proxy. It features a simple UI with input fields, result lists, a progress bar, and a copy-to-clipboard function.
+Simple Proxy Checker is a tool that checks the validity of proxy servers by attempting to connect to `http://www.google.com` through each proxy. It features a simple UI with input fields, result lists, a progress bar, and a copy-to-clipboard function.
 
 ## Prerequisites
 - **OS**: Windows (due to Windows Forms).
